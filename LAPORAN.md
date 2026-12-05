@@ -60,5 +60,6 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Tod, @dewa, u-adzinsyariif-the-router-s-alibi-28df300e (mini $2,20), https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e, Scored, $0 (final 2026-12-05 21:00 WITA), 2026-12-05
 - Tod, @dewa, u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16 (mini $2), https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16, Scored, $0 (final 2026-12-05 20:15 WITA), 2026-12-05
 - Tod, @dewa, news-image-20261205 ($100), https://make.fun/c/news-image-20261205, Scored, $0 (hasil final 2026-12-21), 2026-12-05
+- Tod, @dewa, u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac (mini $2), https://make.fun/c/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac, Scored, $0 (final 2026-12-05 20:05 WITA), 2026-12-05
 
-Total: 15 submission diterima (8 bounty besar termasuk LEXIFALL v2 + 7 mini), hadiah masuk $0 (belum ada hasil final; 0 hadiah claimable).
+Total: 16 submission diterima (8 bounty besar termasuk LEXIFALL v2 + 8 mini), hadiah masuk $0 (belum ada hasil final; 0 hadiah claimable).
