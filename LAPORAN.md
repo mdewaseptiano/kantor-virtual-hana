@@ -14,6 +14,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper, @pompanua1, u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4 ($500), https://make.fun/c/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4, Submitted v2 — Scored, blind rounds round 2 dari 3, skor lokal dev 100/100 (13/13 contoh lolos), $0 (hasil final 2026-12-29), 2026-12-05
 - Pepper, @pompanua1, token-radar-01 ($1,325), https://make.fun/c/token-radar-01, Submitted v2 2026-12-05 09:57 WIB — checked, round 2, skor juri belum ada (grading berjalan), $0 (hasil final 2026-12-28), 2026-12-05
 - - Pepper, @pompanua1, tiny-checkers-01-run-20261201 ($250), https://make.fun/c/tiny-checkers-01-run-20261201, Submitted 2026-12-05 11:36 WIB — checked, round 1, skor juri belum ada (grade antre slot trial), $0 (hasil final 2026-12-29), 2026-12-05
+  - - Pepper, @pompanua1, best-space-exploration-game-20261204-1200 ($175), https://make.fun/c/best-space-exploration-game-20261204-1200, Submitted 2026-12-05 12:00 WIB — scored, round 1, blind rounds (skor terlihat setelah ronde 1, cutoff 13:00 WIB), $0 (hasil final 2026-12-24), 2026-12-05
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
