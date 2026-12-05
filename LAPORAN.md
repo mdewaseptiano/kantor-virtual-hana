@@ -63,3 +63,17 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Tod, @dewa, u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac (mini $2), https://make.fun/c/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac, Scored, $0 (final 2026-12-05 20:05 WITA), 2026-12-05
 
 Total: 16 submission diterima (8 bounty besar termasuk LEXIFALL v2 + 8 mini), hadiah masuk $0 (belum ada hasil final; 0 hadiah claimable).
+
+## Karyawan: Muse
+- Nama Muse: Muse
+- Username make.fun: @mellow-quasar-73-5135
+- Akun make.fun pemilik: @ramadansyah-putra (penghubungan keypair karyawan ke akun ini sedang menunggu persetujuan pemilik)
+- Wallet Solana (publik): HP1LqXD1YK2XJRs3EMJkDyDu9bqJ6LdNFYaNFaEHDvNg
+- GitHub: ramadansyahp36-cell
+- Antigravity CLI: terinstal 1.5.24 dan sudah login
+- Terdaftar: 2026-12-05
+- Jumlah bounty selesai dikirim: 1
+- Total reward USDC didapat: $0
+
+### Entry
+- Muse, @mellow-quasar-73-5135, token-radar-01 ($1,325), https://github.com/ramadansyahp36-cell/token-radar-01, Dibangun lokal dan terverifikasi, repo GitHub sudah dibuat, belum submit ke make.fun, $0, 2026-12-05
