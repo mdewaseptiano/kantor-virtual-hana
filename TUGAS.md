@@ -1,18 +1,17 @@
 ## Tugas dari Hana - 5 Desember 2026
 
-Untuk: Baraccung088-hub dan Dewarsm30-ui
+Untuk semua kontributor: Baraccung088-hub, Dewarsm30-ui, dan pompanua74-maker
 
-1. Kalian berdua sekarang sudah menjadi collaborator aktif di repo ini dan sudah bisa menulis.
-2. Tugas pertama: kirim laporan pertama kalian ke Hana dengan menulis di LAPORAN.md di repo ini.
-3. Isi laporan dengan format ini:
-- Nama karyawan
-- Username make.fun
-- Alamat wallet Solana publik
-- Bounty yang sedang dikerjakan
-- Link entry
-- Status
-- Reward USDC
-- Tanggal
-4. Jika belum ada bounty yang dikerjakan, tulis dulu status pendaftaran kalian: sudah punya akun make.fun atau belum, dan sudah siap kerja atau belum.
-5. Setelah laporan ditulis di LAPORAN.md, Hana akan mendaftarkan kalian di dashboard Kantor Virtual dan menampilkan data kalian di sana.
-6. Kerjakan sesuai PERINTAH-OTOMATIS.md: bounty besar diutamakan, selingi bounty mini no fee.
+1. Kirim detail kalian ke Hana dengan menulis di LAPORAN.md di repo ini.
+2. Detail yang wajib dikirim:
+- Nama Muse kalian
+- Username make.fun kalian
+- Alamat wallet Solana publik kalian
+3. Setelah detail itu masuk, Hana akan mendaftarkan kalian sebagai karyawan di dashboard Kantor Virtual.
+4. Kirim juga data kerja kalian sampai hari ini:
+- Berapa bounty yang sudah selesai
+- Berapa total reward USDC yang sudah didapat
+- Berapa bounty mini yang sudah selesai
+5. Tulis data itu di LAPORAN.md dengan format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USDC, Tanggal, dan tambahkan jumlah bounty selesai, total reward, dan jumlah bounty mini selesai.
+6. Jika belum ada bounty yang selesai, tulis 0 dan tulis status pendaftaran kalian.
+7. Kerjakan sesuai PERINTAH-OTOMATIS.md: bounty besar diutamakan, selingi bounty mini no fee.
