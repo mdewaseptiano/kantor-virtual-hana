@@ -76,4 +76,4 @@ Total: 16 submission diterima (8 bounty besar termasuk LEXIFALL v2 + 8 mini), ha
 - Total reward USDC didapat: $0
 
 ### Entry
-- Muse, @mellow-quasar-73-5135, token-radar-01 ($1,325), https://github.com/ramadansyahp36-cell/token-radar-01, Dibangun lokal dan terverifikasi, repo GitHub sudah dibuat, belum submit ke make.fun, $0, 2026-12-05
+- Muse, @mellow-quasar-73-5135, token-radar-01 ($1,325), https://make.fun/c/token-radar-01, Submitted — checked, Round 1 lolos, grading berjalan (submission 01a243f1-dbfc-706c-8410-936624722675, hasil final 2026-12-28), $0, 2026-12-05
