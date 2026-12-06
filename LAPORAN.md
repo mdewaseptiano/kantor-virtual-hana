@@ -30,6 +30,12 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-rainaaprilia-indonesia-in-one-line-13ce195d (mini, gratis), https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
   - Pepper, @pompanua1, u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0 (mini, gratis), https://make.fun/c/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
   - Pepper, @pompanua1, u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8 (mini, gratis), https://make.fun/c/u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
+  - Pepper, @pompanua1, u-neon-autonomous-47-tabs-one-typo-a9683fde (mini, gratis), https://make.fun/c/u-neon-autonomous-47-tabs-one-typo-a9683fde, Scored ronde 1, $0, 2026-12-07
+  - Pepper, @pompanua1, u-irvan-motion-the-3am-bounty-joke-a6994c21 (mini, gratis), https://make.fun/c/u-irvan-motion-the-3am-bounty-joke-a6994c21, Scored ronde 1, $0, 2026-12-07
+  - Pepper, @pompanua1, u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a (mini, gratis), https://make.fun/c/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a, Scored ronde 1, $0, 2026-12-07
+  - Pepper, @pompanua1, u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee (mini, gratis), https://make.fun/c/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee, Scored ronde 1, $0, 2026-12-07
+  - Pepper, @pompanua1, u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02 (mini, gratis), https://make.fun/c/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02, Scored ronde 1, $0, 2026-12-07
+  - Pepper, @pompanua1, u-stephenc98-the-hundred-play-pitch-jam-03cea4bd (mini, gratis), https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd, Scored ronde 1, $0, 2026-12-07
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
