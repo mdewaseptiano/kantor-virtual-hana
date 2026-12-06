@@ -37,6 +37,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02 (mini, gratis), https://make.fun/c/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02, Scored ronde 1, $0, 2026-12-07
   - Pepper, @pompanua1, u-stephenc98-the-hundred-play-pitch-jam-03cea4bd (mini, gratis), https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd, Scored ronde 1, $0, 2026-12-07
   - Pepper, @pompanua1, u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3 (mini $2, Rendang Sapi Padang), https://make.fun/c/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3, Submitted 2026-12-07 01:13 WIB — Scored round 1, entries close 8 Des 01:00 WIB, $0, 2026-12-07
+    - Pepper, @pompanua1, best-point-and-click-game-20261206-2000 ($100, The Lantern Keeper's Last Night, 50 tempat berbayar), https://make.fun/c/best-point-and-click-game-20261206-2000, Submitted 2026-12-07 03:25 WIB - Checked round 1, blind rounds, $0 (hasil final 2026-12-22), 2026-12-07
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
