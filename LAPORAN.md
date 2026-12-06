@@ -15,6 +15,13 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper, @pompanua1, token-radar-01 ($1,325), https://make.fun/c/token-radar-01, Submitted v2 2026-12-05 09:57 WIB — checked, round 2, skor juri belum ada (grading berjalan), $0 (hasil final 2026-12-28), 2026-12-05
 - - Pepper, @pompanua1, tiny-checkers-01-run-20261201 ($250), https://make.fun/c/tiny-checkers-01-run-20261201, Submitted 2026-12-05 11:36 WIB — checked, round 1, skor juri belum ada (grade antre slot trial), $0 (hasil final 2026-12-29), 2026-12-05
   - Pepper, @pompanua1, best-space-exploration-game-20261204-1200 ($175), https://make.fun/c/best-space-exploration-game-20261204-1200, Submitted 2026-12-05 12:00 WIB — scored, round 1, blind rounds (skor terlihat setelah ronde 1, cutoff 13:00 WIB), $0 (hasil final 2026-12-24), 2026-12-05
+  - Pepper, @pompanua1, u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 ($100), https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01, Submitted v2 — Checked, blind rounds, hasil final 2026-12-31, $0, 2026-12-06
+  - Pepper, @pompanua1, u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4 ($50), https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4, Submitted — Checked round 1, hasil final 2027-01-05, $0, 2026-12-06
+  - Pepper, @pompanua1, rubiks-cube-solver-01-run-20261206 ($150), https://make.fun/c/rubiks-cube-solver-01-run-20261206, Submitted — Checked round 1, hasil final 2026-12-29, $0, 2026-12-06
+  - Pepper, @pompanua1, news-image-20261206 ($100), https://make.fun/c/news-image-20261206, Submitted — Checked round 1, hasil final 2026-12-22, $0, 2026-12-06
+  - Pepper, @pompanua1, u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af (mini, gratis), https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af, Submitted — Scored round 1, final 7 Des 22:10 WIB, $0, 2026-12-06
+  - Pepper, @pompanua1, u-pucuys-the-one-sentence-office-joke-off-58c79c87 (mini, gratis), https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87, Submitted — Scored round 1, final 10 Des, $0, 2026-12-06
+  - Pepper, @pompanua1, u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b (mini, gratis), https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b, Submitted v2 — Scored round 1, final 7 Des 21:00 WIB, $0, 2026-12-06
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
