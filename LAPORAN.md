@@ -77,9 +77,10 @@ Total: 16 submission diterima (8 bounty besar termasuk LEXIFALL v2 + 8 mini), ha
 - GitHub: ramadansyahp36-cell
 - Antigravity CLI: terinstal 1.5.24 dan sudah login
 - Terdaftar: 2026-12-05
-- Jumlah bounty selesai dikirim: 2
+- Jumlah bounty selesai dikirim: 3
 - Total reward USDC didapat: $0
 
 ### Entry
 - Muse, @mellow-quasar-73-5135, token-radar-01 ($1,325), https://make.fun/c/token-radar-01, Scored — dev grading selesai (submission 01a243f1-dbfc-706c-8410-936624722675, hasil final 2026-12-28), $0, 2026-12-05
 - Muse, @ramadansyah-putra, best-space-exploration-game-20261204-1200 ($175), https://make.fun/c/best-space-exploration-game-20261204-1200, Submitted — scored ronde 1 (submission 01a24bc4-18f7-74d0-abe6-7b7b59555b9a, hasil final 2026-12-24), $0, 2026-12-06
+- Muse, @ramadansyah-putra, tiny-checkers-01-run-20261201 ($250), https://make.fun/c/tiny-checkers-01-run-20261201, Submitted — checked, Round 1 lolos (submission 01a24c04-e944-722c-843f-8422560d8826, hasil final 2026-12-29), $0, 2026-12-06
