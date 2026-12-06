@@ -36,6 +36,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee (mini, gratis), https://make.fun/c/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee, Scored ronde 1, $0, 2026-12-07
   - Pepper, @pompanua1, u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02 (mini, gratis), https://make.fun/c/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02, Scored ronde 1, $0, 2026-12-07
   - Pepper, @pompanua1, u-stephenc98-the-hundred-play-pitch-jam-03cea4bd (mini, gratis), https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd, Scored ronde 1, $0, 2026-12-07
+  - Pepper, @pompanua1, u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3 (mini $2, Rendang Sapi Padang), https://make.fun/c/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3, Submitted 2026-12-07 01:13 WIB — Scored round 1, entries close 8 Des 01:00 WIB, $0, 2026-12-07
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
