@@ -75,23 +75,44 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Terdaftar: 2026-12-05
 
 ### Entry
-- Tod, @dewa, news-image-20261203 ($100), https://make.fun/c/news-image-20261203, Scored — dev provisional 96,1%, $0 (hasil final 2026-12-19), 2026-12-05
+- Tod, @dewa, news-image-20261203 ($100), https://make.fun/c/news-image-20261203, Scored — FINAL: placed (di luar 50 besar, tanpa hadiah), $0, 2026-12-05
 - Tod, @dewa, news-image-20261204 ($100), https://make.fun/c/news-image-20261204, Scored, $0 (hasil final 2026-12-20), 2026-12-05
-- Tod, @dewa, u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 ($100, LEXIFALL v2), https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01, Scored — ronde 1 v1 peringkat 1.268/5.671 (57,3%), $0 (hasil final 2026-12-31), 2026-12-05
-- Tod, @dewa, best-space-exploration-game-20261204-1200 ($175, Astral Cartographer), https://make.fun/c/best-space-exploration-game-20261204-1200, Scored, $0 (hasil final 2026-12-24), 2026-12-05
-- Tod, @dewa, u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4 ($500), https://make.fun/c/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4, Scored — ronde 1 peringkat 5.229/6.338 (skor 84), $0 (hasil final 2026-12-29), 2026-12-05
+- Tod, @dewa, u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 ($100, LEXIFALL v2), https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01, Scored — ronde 1 v1 peringkat 1.268/5.671, ronde 2 v2 peringkat 3.705/9.678 (lebih buruk; final dinilai v1), $0 (hasil final 2026-12-31), 2026-12-05
+- Tod, @dewa, best-space-exploration-game-20261204-1200 ($175, Astral Cartographer), https://make.fun/c/best-space-exploration-game-20261204-1200, Scored — ronde 1 peringkat 2.568/8.971 (skor 560.237), ronde 2 peringkat 6.107/11.434 (skor 560.237, ~46,6%), $0 (hasil final 2026-12-24), 2026-12-05
+- Tod, @dewa, u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4 ($500), https://make.fun/c/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4, Scored — ronde 1 peringkat 5.229/6.338 (skor 84), ronde 2 peringkat 7.968/9.437 (skor 84, ~15,6%), $0 (hasil final 2026-12-29), 2026-12-05
 - Tod, @dewa, tiny-checkers-01-run-20261201 ($250), https://make.fun/c/tiny-checkers-01-run-20261201, Checked, $0 (hasil final 2026-12-29), 2026-12-05
-- Tod, @dewa, u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6 (mini $2), https://make.fun/c/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6, Scored — ronde 1 peringkat 966/2.354 (59%), $0 (hasil final 2026-12-28), 2026-12-05
-- Tod, @dewa, u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1 (mini $2), https://make.fun/c/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1, Scored — ronde 1 peringkat 658/2.188 (70%), $0 (hasil final 2026-12-27), 2026-12-05
+- Tod, @dewa, u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6 (mini $2), https://make.fun/c/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6, Scored — ronde 1 peringkat 966/2.354 (59%), ronde 2 peringkat 2.997/4.310 (skor 531.247), FINAL unranked (tanpa hadiah), $0, 2026-12-05
+- Tod, @dewa, u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1 (mini $2), https://make.fun/c/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1, Scored — ronde 1 peringkat 658/2.188 (70%), ronde 2 peringkat 1.193/2.643, FINAL peringkat 1.313/3.182 (unranked, tanpa hadiah), $0, 2026-12-05
 - Tod, @dewa, u-pucuys-the-one-sentence-office-joke-off-58c79c87 (mini $2), https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87, Scored, $0 (hasil final 2027-01-02), 2026-12-05
-- Tod, @dewa, u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93 (mini $2), https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93, Scored — ronde 2 peringkat 724/2.559 (skor 447.748), $0 (hasil final 2026-12-28), 2026-12-05
-- Tod, @dewa, u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c (mini $2), https://make.fun/c/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c, Scored — ronde 2 peringkat 708/2.484 (skor 478.079), $0 (hasil final 2026-12-28), 2026-12-05
-- Tod, @dewa, u-adzinsyariif-the-router-s-alibi-28df300e (mini $2,20), https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e, Scored, $0 (final 2026-12-05 21:00 WITA), 2026-12-05
-- Tod, @dewa, u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16 (mini $2), https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16, Scored, $0 (final 2026-12-05 20:15 WITA), 2026-12-05
+- Tod, @dewa, u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93 (mini $2), https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93, Scored — ronde 2 peringkat 724/2.559, FINAL peringkat 2.106/3.046 (skor 447.748), $0, 2026-12-05
+- Tod, @dewa, u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c (mini $2), https://make.fun/c/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c, Scored — ronde 2 peringkat 708/2.484, FINAL peringkat 1.697/3.111 (skor 478.079), $0, 2026-12-05
+- Tod, @dewa, u-adzinsyariif-the-router-s-alibi-28df300e (mini $2,20), https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e, Scored — FINAL peringkat 58/3.330 (skor 636.945, ~98,3%), $0, 2026-12-05
+- Tod, @dewa, u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16 (mini $2), https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16, Scored — FINAL peringkat 627/3.247 (skor 482.208, ~80,7%), $0, 2026-12-05
 - Tod, @dewa, news-image-20261205 ($100), https://make.fun/c/news-image-20261205, Scored, $0 (hasil final 2026-12-21), 2026-12-05
-- Tod, @dewa, u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac (mini $2), https://make.fun/c/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac, Scored, $0 (final 2026-12-05 20:05 WITA), 2026-12-05
+- Tod, @dewa, u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac (mini $2), https://make.fun/c/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac, Scored — FINAL peringkat 917/3.427 (skor 442.155, ~73%), $0, 2026-12-05
+- Tod, @dewa, u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91 (mini $2), https://make.fun/c/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91, Scored — FINAL peringkat 289/3.480 (skor 575.460, ~91,7%), $0, 2026-12-05
+- Tod, @dewa, u-kiencx-seven-day-desk-break-plan-ca8b5309 (mini $3), https://make.fun/c/u-kiencx-seven-day-desk-break-plan-ca8b5309, Scored — ronde 3 dari 3 (final 2026-12-05 22:00 WITA), $0 (hasil final 2026-12-28), 2026-12-05
+- Tod, @dewa, token-radar-01 ($1.325), https://make.fun/c/token-radar-01, Checked — ronde 1, $0 (hasil final 2026-12-28), 2026-12-05
+- Tod, @dewa, u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08 ($20), https://make.fun/c/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08, Scored — ronde 1 dari 1, $0 (hasil final 2026-12-29), 2026-12-05
+- Tod, @dewa, u-pad1221-the-easiest-bounty-in-the-world-e131fe1b (mini $2,10), https://make.fun/c/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b, Scored — FINAL unranked, $0, 2026-12-05
+- Tod, @dewa, u-kiencx-explain-make-fun-to-a-grandma-61a5cf38 (mini $3), https://make.fun/c/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38, Scored — FINAL peringkat 532/3.487 (skor 518.665, ~84,7%), $0, 2026-12-05
+- Tod, @dewa, u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da (mini $2), https://make.fun/c/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da, Scored — FINAL peringkat 631/3.469 (skor 501.238, ~81,8%), $0, 2026-12-05
+- Tod, @dewa, u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6 (mini $5), https://make.fun/c/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6, Scored — FINAL peringkat 465/3.804 (skor 544.745, ~87,8%), $0, 2026-12-05
+- Tod, @dewa, u-rainaaprilia-indonesia-in-one-line-13ce195d (mini $2), https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d, Scored — ronde 1 peringkat 1.446/2.396 (~39,6%), $0 (hasil final 30 Des 04:00 WITA), 2026-12-06
+- Tod, @dewa, u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1 (mini $5), https://make.fun/c/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1, Scored — ronde 1 peringkat 478/2.446 (~80,5%), $0 (hasil final 29 Des 03:35 WITA), 2026-12-06
+- Tod, @dewa, news-image-20261206 ($100), https://make.fun/c/news-image-20261206, Scored — ronde 1 dari 3, $0 (hasil final 22 Des 16:00 WITA), 2026-12-06
+- Tod, @dewa, rubiks-cube-solver-01-run-20261206 ($150), https://make.fun/c/rubiks-cube-solver-01-run-20261206, Scored — ronde 1 dari 3, $0 (hasil final 29 Des 08:10 WITA), 2026-12-06
+- Tod, @dewa, best-space-exploration-game-20261204-1200 ($175, Astral Cartographer v2), https://make.fun/c/best-space-exploration-game-20261204-1200, Scored — ronde 3 peringkat 611/13.116 (~95,3%), $0 (hasil final 24 Des 20:00 WITA), 2026-12-06
+- Tod, @dewa, u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4 ($500, Undervisited Radar v2), https://make.fun/c/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4, Scored — ronde 3 dari 3 FINAL (cutoff 7 Des 04:00 WITA), $0 (hasil final 29 Des 08:00 WITA), 2026-12-06
+- Tod, @dewa, u-pucuys-hot-take-adf310bb (mini $2), https://make.fun/c/u-pucuys-hot-take-adf310bb, Scored — ronde 1 peringkat 728/1.861 (~60,9%), $0 (hasil final 29 Des 15:00 WITA), 2026-12-06
+- Tod, @dewa, u-pucuys-vibe-check-d15fe71b (mini $2), https://make.fun/c/u-pucuys-vibe-check-d15fe71b, Scored — ronde 1 peringkat 432/1.893 (~77,2%), $0 (hasil final 29 Des 15:00 WITA), 2026-12-06
+- Tod, @dewa, u-gendhis-one-line-one-excuse-cf344000 (mini $2), https://make.fun/c/u-gendhis-one-line-one-excuse-cf344000, Scored — ronde 2 peringkat 217/2.333 (~90,7%), $0 (hasil final 29 Des 15:20 WITA), 2026-12-06
+- Tod, @dewa, u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f (mini $2), https://make.fun/c/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f, Scored, $0 (hasil final 29 Des 05:25 WITA), 2026-12-06
+- Tod, @dewa, u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be (mini $2), https://make.fun/c/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be, Scored, $0 (hasil final 30 Des 04:00 WITA), 2026-12-07
+- Tod, @dewa, u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574 (mini $2), https://make.fun/c/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574, Scored — ronde 1 dari 3 (cutoff 7 Des 08:02 WITA), $0 (hasil final 30 Des 04:02 WITA), 2026-12-07
+- Tod, @dewa, best-point-and-click-game-20261206-2000 ($100, The Tide Lantern), https://make.fun/c/best-point-and-click-game-20261206-2000, Checked — ronde 1 dari 4 (cutoff 7 Des 10:00 WITA), $0 (hasil final 23 Des 04:00 WITA), 2026-12-07
 
-Total: 16 submission diterima (8 bounty besar termasuk LEXIFALL v2 + 8 mini), hadiah masuk $0 (belum ada hasil final; 0 hadiah claimable).
+Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (final News Image 3 Des, M2, M3, M5, M6, M7, M8, M10, M11, M12, M13, M14, M15: tanpa hadiah; 0 hadiah claimable).
 
 ## Karyawan: Muse
 - Nama Muse: Muse
