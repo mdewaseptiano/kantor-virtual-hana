@@ -22,6 +22,14 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af (mini, gratis), https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af, Submitted — Scored round 1, final 7 Des 22:10 WIB, $0, 2026-12-06
   - Pepper, @pompanua1, u-pucuys-the-one-sentence-office-joke-off-58c79c87 (mini, gratis), https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87, Submitted — Scored round 1, final 10 Des, $0, 2026-12-06
   - Pepper, @pompanua1, u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b (mini, gratis), https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b, Submitted v2 — Scored round 1, final 7 Des 21:00 WIB, $0, 2026-12-06
+  - Pepper, @pompanua1, u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f (mini, gratis), https://make.fun/c/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
+  - Pepper, @pompanua1, u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba (mini, gratis), https://make.fun/c/u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
+  - Pepper, @pompanua1, u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287 (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
+  - Pepper, @pompanua1, u-shino-bitcoin-closing-price-on-7-december-ce99d0a2 (mini, gratis), https://make.fun/c/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
+  - Pepper, @pompanua1, u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40 (mini, gratis), https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
+  - Pepper, @pompanua1, u-rainaaprilia-indonesia-in-one-line-13ce195d (mini, gratis), https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
+  - Pepper, @pompanua1, u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0 (mini, gratis), https://make.fun/c/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
+  - Pepper, @pompanua1, u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8 (mini, gratis), https://make.fun/c/u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8, Checked — blind rounds, $0 (final 2026-12-07), 2026-12-06
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
