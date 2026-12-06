@@ -38,6 +38,8 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-stephenc98-the-hundred-play-pitch-jam-03cea4bd (mini, gratis), https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd, Scored ronde 1, $0, 2026-12-07
   - Pepper, @pompanua1, u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3 (mini $2, Rendang Sapi Padang), https://make.fun/c/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3, Submitted 2026-12-07 01:13 WIB — Scored round 1, entries close 8 Des 01:00 WIB, $0, 2026-12-07
   - Pepper, @pompanua1, best-point-and-click-game-20261206-2000 ($100, The Lantern Keeper's Last Night, 50 tempat berbayar), https://make.fun/c/best-point-and-click-game-20261206-2000, Submitted 2026-12-07 03:25 WIB - Checked round 1, blind rounds, $0 (hasil final 2026-12-22), 2026-12-07
+  - Pepper, @pompanua1, u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574 (mini $2, gratis), https://make.fun/c/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574, Submitted 2026-12-07 05:15 WIB — Checked round 1, blind rounds, $0 (hasil final 2026-12-07), 2026-12-07
+  - Pepper, @pompanua1, u-cukimbekk-drop-it-like-it-s-prod-97590611 (mini $2, gratis), https://make.fun/c/u-cukimbekk-drop-it-like-it-s-prod-97590611, Submitted 2026-12-07 05:16 WIB — Checked round 1, blind rounds, $0 (hasil final 2026-12-07), 2026-12-07
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
