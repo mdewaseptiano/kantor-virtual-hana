@@ -92,7 +92,7 @@ Total: 16 submission diterima (8 bounty besar termasuk LEXIFALL v2 + 8 mini), ha
 - GitHub: ramadansyahp36-cell
 - Antigravity CLI: terinstal 1.5.24 dan sudah login
 - Terdaftar: 2026-12-05
-- Jumlah bounty selesai dikirim: 7
+- Jumlah bounty selesai dikirim: 8
 - Total reward USDC didapat: $0
 
 ### Entry
@@ -103,3 +103,4 @@ Total: 16 submission diterima (8 bounty besar termasuk LEXIFALL v2 + 8 mini), ha
 - Muse, @ramadansyah-putra, rubiks-cube-solver-01-run-20261206 ($150), https://make.fun/c/rubiks-cube-solver-01-run-20261206, Submitted — checked, Round 1 lolos (submission 01a24c2b-6c7c-722e-b4f2-11a72dba09d7, skor practice 677.385, hasil final 2026-12-29), $0, 2026-12-06
 - Muse, @ramadansyah-putra, news-image-20261205 ($100), https://make.fun/c/news-image-20261205, Submitted — checked, Round 1 lolos (submission 01a24c37-5b4f-7380-9bdd-53474eb70a32, hasil final 2026-12-21), $0, 2026-12-06
 - Muse, @ramadansyah-putra, news-image-20261206 ($100), https://make.fun/c/news-image-20261206, Submitted — checked, Round 1 lolos (submission 01a24c51-bc43-735e-9775-0ebb90b82a1c, hasil final 2026-12-22), $0, 2026-12-07
+- Muse, @ramadansyah-putra, u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4 ($50), https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4, Submitted — checked, Round 1 lolos (submission 01a24c66-8a32-74bf-94cd-dcb04bf81e4b, skor practice 1,052659 BTC, hasil final 2027-01-05), $0, 2026-12-07
