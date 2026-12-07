@@ -11,7 +11,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper, @pompanua1, news-image-20261204 ($100), https://make.fun/c/news-image-20261204, Scored — dev provisional 95.0% (11 menang, 1 seri, 0 kalah), $0 (hasil final 2026-12-20), 2026-12-05
 - Pepper, @pompanua1, news-image-20261205 ($100), https://make.fun/c/news-image-20261205, Scored — dev provisional 92.7% (5 menang, 5 seri, 2 kalah), $0 (hasil final 2026-12-21), 2026-12-05
 - Pepper, @pompanua1, u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1 (mini, gratis), https://make.fun/c/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1, Final — rank 2354/3182, tidak masuk 10 tempat berbayar, $0, 2026-12-05
-- Pepper, @pompanua1, u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4 ($500), https://make.fun/c/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4, Final — rank 9654/19886, skor 42, $0 (hasil final 2026-12-07), 2026-12-05
+- Pepper, @pompanua1, u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4 ($500), https://make.fun/c/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4, Final — rank 9654/19886, skor 42, tidak masuk 15 tempat berbayar, $0 (hasil final 7 Des 2026), 2026-12-05
 - Pepper, @pompanua1, token-radar-01 ($1,325), https://make.fun/c/token-radar-01, Submitted v2 2026-12-05 09:57 WIB — checked, round 2, skor juri belum ada (grading berjalan), $0 (hasil final 2026-12-28), 2026-12-05
 - - Pepper, @pompanua1, tiny-checkers-01-run-20261201 ($250), https://make.fun/c/tiny-checkers-01-run-20261201, Submitted 2026-12-05 11:36 WIB — checked, round 1, skor juri belum ada (grade antre slot trial), $0 (hasil final 2026-12-29), 2026-12-05
   - Pepper, @pompanua1, best-space-exploration-game-20261204-1200 ($175), https://make.fun/c/best-space-exploration-game-20261204-1200, Submitted 2026-12-05 12:00 WIB — scored, round 1, blind rounds (skor terlihat setelah ronde 1, cutoff 13:00 WIB), $0 (hasil final 2026-12-24), 2026-12-05
@@ -40,16 +40,16 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, best-point-and-click-game-20261206-2000 ($100, The Lantern Keeper's Last Night, 50 tempat berbayar), https://make.fun/c/best-point-and-click-game-20261206-2000, Submitted 2026-12-07 03:25 WIB - Checked round 1, blind rounds, $0 (hasil final 2026-12-22), 2026-12-07
   - Pepper, @pompanua1, u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574 (mini $2, gratis), https://make.fun/c/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574, Submitted 2026-12-07 05:15 WIB — Checked round 1, blind rounds, $0 (hasil final 2026-12-07), 2026-12-07
   - Pepper, @pompanua1, u-cukimbekk-drop-it-like-it-s-prod-97590611 (mini $2, gratis), https://make.fun/c/u-cukimbekk-drop-it-like-it-s-prod-97590611, Submitted 2026-12-07 05:16 WIB — Checked round 1, blind rounds, $0 (hasil final 2026-12-07), 2026-12-07
-- Pepper, @pompanua1, u-pucuys-vibe-check-d15fe71b (mini, gratis), https://make.fun/c/u-pucuys-vibe-check-d15fe71b, Checked — round 1, $0, 2026-12-07
-- Pepper, @pompanua1, u-pucuys-hot-take-adf310bb (mini, gratis), https://make.fun/c/u-pucuys-hot-take-adf310bb, Scored — round 1, $0, 2026-12-07
-- Pepper, @pompanua1, u-gendhis-one-line-one-excuse-cf344000 (mini, gratis), https://make.fun/c/u-gendhis-one-line-one-excuse-cf344000, Scored — round 1, $0, 2026-12-07
-- Pepper, @pompanua1, u-mfnakmal-best-one-line-of-python-04eb5875 (mini, gratis), https://make.fun/c/u-mfnakmal-best-one-line-of-python-04eb5875, Scored — round 1, $0, 2026-12-07
-- Pepper, @pompanua1, u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2 (mini, gratis), https://make.fun/c/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2, Checked — round 1, $0, 2026-12-07
-- Pepper, @pompanua1, u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be, Scored — round 1, $0, 2026-12-07
-- Pepper, @pompanua1, u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f, Scored — round 1, $0, 2026-12-07
-- Pepper, @pompanua1, u-adzinsyariif-quantum-one-liner-sprint-fbe18676 (mini, gratis), https://make.fun/c/u-adzinsyariif-quantum-one-liner-sprint-fbe18676, Scored — round 1, $0, 2026-12-07
-- Pepper, @pompanua1, u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804 (mini, gratis), https://make.fun/c/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804, Scored — round 1, $0, 2026-12-07
-- Pepper, @pompanua1, u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f (mini, gratis), https://make.fun/c/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f, Checked — round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-pucuys-vibe-check-d15fe71b (mini, gratis), https://make.fun/c/u-pucuys-vibe-check-d15fe71b, Submitted — Checked round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-pucuys-hot-take-adf310bb (mini, gratis), https://make.fun/c/u-pucuys-hot-take-adf310bb, Submitted — Scored round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-gendhis-one-line-one-excuse-cf344000 (mini, gratis), https://make.fun/c/u-gendhis-one-line-one-excuse-cf344000, Submitted — Scored round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-mfnakmal-best-one-line-of-python-04eb5875 (mini, gratis), https://make.fun/c/u-mfnakmal-best-one-line-of-python-04eb5875, Submitted — Scored round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2 (mini, gratis), https://make.fun/c/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2, Submitted — Checked round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be, Submitted — Scored round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f, Submitted — Scored round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-adzinsyariif-quantum-one-liner-sprint-fbe18676 (mini, gratis), https://make.fun/c/u-adzinsyariif-quantum-one-liner-sprint-fbe18676, Submitted — Scored round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804 (mini, gratis), https://make.fun/c/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804, Submitted — Scored round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f (mini, gratis), https://make.fun/c/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f, Submitted — Checked round 1, $0, 2026-12-07
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
