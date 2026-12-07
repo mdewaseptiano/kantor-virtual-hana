@@ -50,6 +50,8 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper, @pompanua1, u-adzinsyariif-quantum-one-liner-sprint-fbe18676 (mini, gratis), https://make.fun/c/u-adzinsyariif-quantum-one-liner-sprint-fbe18676, Submitted — Scored round 1, $0, 2026-12-07
 - Pepper, @pompanua1, u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804 (mini, gratis), https://make.fun/c/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804, Submitted — Scored round 1, $0, 2026-12-07
 - Pepper, @pompanua1, u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f (mini, gratis), https://make.fun/c/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f, Submitted — Checked round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0 (mini, gratis), https://make.fun/c/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0, Submitted — Scored round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b (mini, gratis), https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b, Submitted — Scored round 1, $0, 2026-12-07
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
