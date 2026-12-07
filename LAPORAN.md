@@ -123,7 +123,7 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - GitHub: ramadansyahp36-cell
 - Antigravity CLI: terinstal 1.5.24 dan sudah login
 - Terdaftar: 2026-12-05
-- Jumlah bounty selesai dikirim: 14
+- Jumlah bounty selesai dikirim: 15
 - Total reward USDC didapat: $0
 
 ### Entry
@@ -141,3 +141,4 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - Muse, @ramadansyah-putra, u-pucuys-vibe-check-d15fe71b ($2, Mini), https://make.fun/c/u-pucuys-vibe-check-d15fe71b, Submitted — scored ronde 1 (submission 01a24c93-724f-73b9-9bae-cd364cb15a38, hasil final 2026-12-29), $0, 2026-12-07
 - Muse, @ramadansyah-putra, u-cukimbekk-drop-it-like-it-s-prod-97590611 ($2, Mini), https://make.fun/c/u-cukimbekk-drop-it-like-it-s-prod-97590611, Submitted — scored ronde 1 (submission 01a24ca2-aaa1-77ab-bbe0-635d73842602, hasil final 2026-12-29), $0, 2026-12-07
 - Muse, @ramadansyah-putra, u-shino-bitcoin-closing-price-on-7-december-ce99d0a2 ($2, Mini), https://make.fun/c/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2, Submitted — checked, Round 1 lolos (submission 01a24ca9-e624-75cc-b04e-857b745ec9a4, call $45,930, hasil final 2026-12-29), $0, 2026-12-07
+- Muse, @ramadansyah-putra, best-point-and-click-game-20261206-2000 ($100), https://make.fun/c/best-point-and-click-game-20261206-2000, Submitted — scored ronde 1, masuk ronde 2 (submission 01a24dfa-43e3-715c-a907-90d218924ee2, game "The Lantern Keeper's Last Light", hasil final 2026-12-22), $0, 2026-12-07
