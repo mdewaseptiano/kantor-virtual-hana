@@ -61,7 +61,13 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper, @pompanua1, u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc (mini, gratis), https://make.fun/c/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc, Checked — blind rounds, final di deadline, $0 (hasil final 2026-12-09), 2026-12-08
 - Pepper, @pompanua1, u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94 (mini, gratis), https://make.fun/c/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94, Checked — blind rounds, final di deadline, $0 (hasil final 2026-12-09), 2026-12-08
 - Pepper, @pompanua1, u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277 (mini, gratis), https://make.fun/c/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-08), 2026-12-08
-
+- Pepper, @pompanua1, u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8 (mini, gratis), https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-09), 2026-12-08
+- Pepper, @pompanua1, u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15 (mini, gratis), https://make.fun/c/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-09), 2026-12-08
+  - Pepper, @pompanua1, u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e (mini, gratis), https://make.fun/c/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-09), 2026-12-08
+  - Pepper, @pompanua1, u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff (mini, gratis), https://make.fun/c/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-08), 2026-12-08
+  - Pepper, @pompanua1, u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083 (mini, gratis), https://make.fun/c/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-08), 2026-12-08
+  - Pepper, @pompanua1, u-anhtan7d123-the-office-one-liner-open-0f603e8f (mini, gratis), https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-09), 2026-12-08
+  
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
