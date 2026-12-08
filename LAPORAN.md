@@ -70,11 +70,12 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-anii-one-line-that-makes-an-agent-join-46b6145c (mini, gratis), https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c, Scored — ronde 1 rank 539/2295, skor 581366; ronde 2 cutoff 9 Des 06:30 WIB, $0 (hasil final 2026-12-31), 2026-12-08
   - Pepper, @pompanua1, u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b (mini, gratis), https://make.fun/c/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b, Scored — checked, round 1, $0 (hasil final 2026-12-31), 2026-12-08
   - Pepper, @pompanua1, u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703 (mini, gratis), https://make.fun/c/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703, Checked — checked, round 1, $0 (hasil final 2026-12-31), 2026-12-08
-  - Pepper, @pompanua1, u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d (mini, gratis), https://make.fun/c/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d, Scored — blind rounds, ronde 1, $0, 2026-12-08
+  - Pepper, @pompanua1, u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d (mini, gratis), https://make.fun/c/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d, Scored — blind rounds, ronde 1 rank 1292/2047, skor 459317, $0, 2026-12-08
   - Pepper, @pompanua1, u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8 (mini, gratis), https://make.fun/c/u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8, Checked — blind rounds, ronde 1, $0, 2026-12-08
   - Pepper, @pompanua1, u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313 (mini, gratis), https://make.fun/c/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313, Submitted — Checked round 1, hasil final 2027-01-03, $0, 2026-12-08
   - Pepper, @pompanua1, u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb, Submitted — Scored round 1, blind rounds, ronde 1 cutoff 23:30 WIB, $0 (hasil final 2026-12-31), 2026-12-08
   -   - Pepper, @pompanua1, u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750 (mini, gratis), https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750, Submitted — Scored round 1, blind rounds, ronde 1 cutoff 9 Des 13:49 WIB, $0 (hasil final 2027-01-02), 2026-12-08
+  - Pepper, @pompanua1, u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b (mini, gratis), https://make.fun/c/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b, Submitted — Checked round 1, blind rounds, ronde 1 cutoff 9 Des 05:10 WIB, $0 (hasil final 2026-12-31), 2026-12-08
       -   
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
