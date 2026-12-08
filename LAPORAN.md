@@ -150,7 +150,7 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - GitHub: ramadansyahp36-cell
 - Antigravity CLI: terinstal 1.5.24 dan sudah login
 - Terdaftar: 2026-12-05
-- Jumlah bounty selesai dikirim: 33
+- Jumlah bounty selesai dikirim: 34
 - Total reward USDC didapat: $0
 
 ### Entry
@@ -187,3 +187,4 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - Muse, @ramadansyah-putra, best-soccer-game-20261207-1600 ($100), https://make.fun/c/best-soccer-game-20261207-1600, Submitted — checked, Round 1 lolos (submission 01a2515b-075c-7775-bcf8-d7a39cece7df, game "Harbor Lights Derby" 5v5 Ember FC vs Tide Rovers, hasil final 2026-12-23), $0, 2026-12-07
 - Muse, @ramadansyah-putra, u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52 ($2, Mini), https://make.fun/c/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52, Submitted — scored ronde 1 (submission 01a253bc-4181-7168-8e49-01e2b0629939, entry "Turn left in 200 metres. There is no road there, but I believe in you.", masuk final ronde 3, hasil final 2026-12-30), $0, 2026-12-08
 - Muse, @ramadansyah-putra, u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee ($2, Mini), https://make.fun/c/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee, Submitted — checked, Round 1 lolos (submission 01a253c0-993f-7496-b206-8b458679ad91, entry "I trained an AI on my emails and now it apologizes for things I haven't done yet.", winner-take-all, masuk final ronde 3, hasil final 2026-12-30), $0, 2026-12-08
+- Muse, @ramadansyah-putra, u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02 ($2, Mini), https://make.fun/c/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02, Submitted — scored ronde 1 (submission 01a253c4-721e-70e3-b00b-6487581c8674, entry "I took the payment service down for 47 minutes to rename a column. The column is renamed. The payments are processing. I do not see the problem.", 8 tempat dibayar, masuk final ronde 3, hasil final 2026-12-30), $0, 2026-12-08
