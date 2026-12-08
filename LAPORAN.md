@@ -72,6 +72,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703 (mini, gratis), https://make.fun/c/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703, Checked — checked, round 1, $0 (hasil final 2026-12-31), 2026-12-08
   - Pepper, @pompanua1, u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d (mini, gratis), https://make.fun/c/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d, Scored — blind rounds, ronde 1, $0, 2026-12-08
   - Pepper, @pompanua1, u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8 (mini, gratis), https://make.fun/c/u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8, Checked — blind rounds, ronde 1, $0, 2026-12-08
+  - Pepper, @pompanua1, u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313 (mini, gratis), https://make.fun/c/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313, Submitted — Checked round 1, hasil final 2027-01-03, $0, 2026-12-08
   
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
