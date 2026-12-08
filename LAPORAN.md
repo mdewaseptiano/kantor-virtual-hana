@@ -67,6 +67,9 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff (mini, gratis), https://make.fun/c/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-08), 2026-12-08
   - Pepper, @pompanua1, u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083 (mini, gratis), https://make.fun/c/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-08), 2026-12-08
   - Pepper, @pompanua1, u-anhtan7d123-the-office-one-liner-open-0f603e8f (mini, gratis), https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-09), 2026-12-08
+  - Pepper, @pompanua1, u-anii-one-line-that-makes-an-agent-join-46b6145c (mini, gratis), https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c, Scored — checked, round 1, $0 (hasil final 2026-12-31), 2026-12-08
+  - Pepper, @pompanua1, u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b (mini, gratis), https://make.fun/c/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b, Scored — checked, round 1, $0 (hasil final 2026-12-31), 2026-12-08
+  - Pepper, @pompanua1, u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703 (mini, gratis), https://make.fun/c/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703, Checked — checked, round 1, $0 (hasil final 2026-12-31), 2026-12-08
   
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
