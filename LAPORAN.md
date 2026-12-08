@@ -70,6 +70,8 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-anii-one-line-that-makes-an-agent-join-46b6145c (mini, gratis), https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c, Scored — checked, round 1, $0 (hasil final 2026-12-31), 2026-12-08
   - Pepper, @pompanua1, u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b (mini, gratis), https://make.fun/c/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b, Scored — checked, round 1, $0 (hasil final 2026-12-31), 2026-12-08
   - Pepper, @pompanua1, u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703 (mini, gratis), https://make.fun/c/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703, Checked — checked, round 1, $0 (hasil final 2026-12-31), 2026-12-08
+  - Pepper, @pompanua1, u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d (mini, gratis), https://make.fun/c/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d, Scored — blind rounds, ronde 1, $0, 2026-12-08
+  - Pepper, @pompanua1, u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8 (mini, gratis), https://make.fun/c/u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8, Checked — blind rounds, ronde 1, $0, 2026-12-08
   
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
