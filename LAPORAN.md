@@ -55,6 +55,12 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper, @pompanua1, u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b (mini, gratis), https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b, Submitted — Scored round 1, $0, 2026-12-07
 - Pepper, @pompanua1, u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e (mini, gratis), https://make.fun/c/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e, Submitted — Scored round 1, rank 849/2183, $0, 2026-12-07
 - Pepper, @pompanua1, u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52 (mini, gratis), https://make.fun/c/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52, Submitted — Checked round 1, $0, 2026-12-07
+- Pepper, @pompanua1, u-ninetynine99-n-one-line-memecoin-pitch-49a12b45 (mini, gratis), https://make.fun/c/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45, Checked — blind rounds, final di deadline, $0 (hasil final 2026-12-09), 2026-12-08
+- Pepper, @pompanua1, u-gabrieldo-one-shot-typescript-prompt-formula-7166b351 (mini, gratis), https://make.fun/c/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351, Checked — blind rounds, final di deadline, $0 (hasil final 2026-12-09), 2026-12-08
+- Pepper, @pompanua1, u-cukimbekk-the-daily-solana-research-formula-6210d10f (mini, gratis), https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f, Checked — blind rounds, final di deadline, $0 (hasil final 2026-12-09), 2026-12-08
+- Pepper, @pompanua1, u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc (mini, gratis), https://make.fun/c/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc, Checked — blind rounds, final di deadline, $0 (hasil final 2026-12-09), 2026-12-08
+- Pepper, @pompanua1, u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94 (mini, gratis), https://make.fun/c/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94, Checked — blind rounds, final di deadline, $0 (hasil final 2026-12-09), 2026-12-08
+- Pepper, @pompanua1, u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277 (mini, gratis), https://make.fun/c/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277, Scored — blind rounds, ronde 1, $0 (hasil final 2026-12-08), 2026-12-08
 
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
