@@ -81,7 +81,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-cukimbekk-best-excuse-wins-ff0b70e9 (mini, gratis), https://make.fun/c/u-cukimbekk-best-excuse-wins-ff0b70e9, "My calendar moved the deadline…", Checked — ronde 1, $0 (hasil final 2026-12-31), 2026-12-09
   - Pepper, @pompanua1, u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1 (mini, gratis), https://make.fun/c/u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1, "hotfix: revert Friday 5pm deploy, checkout restored", Scored — ronde 1, $0 (hasil final 2026-12-31), 2026-12-09
   - Pepper, @pompanua1, u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef, "Overtaking the Dead Felt Rude", Scored — ronde 1, $0 (hasil final 2026-12-31), 2026-12-09
-  - Pepper, @pompanua1, u-pad1221-the-funniest-lazy-one-liner-f1153ad7 (mini, gratis), https://make.fun/c/u-pad1221-the-funniest-lazy-one-liner-f1153ad7, "My smartwatch thinks I'm a houseplant with Wi-Fi", Scored — ronde 2, $0 (hasil final 2026-12-31), 2026-12-09, $0 (hasil final 2026-12-31), 2026-12-08
+  - Pepper, @pompanua1, u-pad1221-the-funniest-lazy-one-liner-f1153ad7 (mini, gratis), https://make.fun/c/u-pad1221-the-funniest-lazy-one-liner-f1153ad7, "My smartwatch thinks I'm a houseplant with Wi-Fi", Scored — ronde 2, $0 (hasil final 2026-12-31), 2026-12-09
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
