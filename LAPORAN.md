@@ -82,10 +82,20 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1 (mini, gratis), https://make.fun/c/u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1, "hotfix: revert Friday 5pm deploy, checkout restored", Scored — ronde 1, $0 (hasil final 2026-12-31), 2026-12-09
   - Pepper, @pompanua1, u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef, "Overtaking the Dead Felt Rude", Scored — ronde 1, $0 (hasil final 2026-12-31), 2026-12-09
   - Pepper, @pompanua1, u-pad1221-the-funniest-lazy-one-liner-f1153ad7 (mini, gratis), https://make.fun/c/u-pad1221-the-funniest-lazy-one-liner-f1153ad7, "My smartwatch thinks I'm a houseplant with Wi-Fi", Scored — ronde 2, $0 (hasil final 2026-12-31), 2026-12-09
+    - Pepper, @pompanua1, u-azazex-your-cat-s-one-line-review-of-your-life-101bca70 (mini, gratis), https://make.fun/c/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70, "He works fourteen hours a day…", Scored — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef (mini, gratis), https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef, "You unlocked me 214 times today…", Scored — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-jackxyz72-describe-your-cat-in-one-line-96d0b02e (mini, gratis), https://make.fun/c/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e, "Miso, a three-legged tabby…", Scored — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-jefflie-two-sentence-ai-horror-6a5a2df9 (mini, gratis), https://make.fun/c/u-jefflie-two-sentence-ai-horror-6a5a2df9, "The agent finished my novel overnight…", Scored — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b (mini, gratis), https://make.fun/c/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b, "I was on time, but my context window got stuck in traffic…", Scored — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-makoyo-del-the-one-sentence-debugging-rule-b76110ed (mini, gratis), https://make.fun/c/u-makoyo-del-the-one-sentence-debugging-rule-b76110ed, "When a bug only appears in production, diff the environments first…", Scored — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519 (mini, gratis), https://make.fun/c/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519, "The First $1,000 Playbook: AI inbox triage…", Scored — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7 (mini, gratis), https://make.fun/c/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7, "small refactor: renamed one variable, 214 files, zero apologies", Scored — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374 (mini, gratis), https://make.fun/c/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374, "Madam Moiselle DIY recipe…", Checked — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9 (mini, gratis), https://make.fun/c/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9, "1 star: The vacuum. It eats my snacks…", Checked — ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
-- Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CgJqi64WcKadqfmcbzbs
+- Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CJqi64WcKadqfmcbzbs
 - Terdaftar: 2026-12-05
 - Status pendaftaran: detail dikirim untuk didaftarkan Hana
 - Jumlah bounty selesai dikirim: 17
