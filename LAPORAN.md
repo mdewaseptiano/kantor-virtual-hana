@@ -98,6 +98,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper, @pompanua1, u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993 (mini, gratis), https://make.fun/c/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993, Submitted — Scored round 1, counts from round 2, $0 (hasil final 2027-01-01), 2026-12-09
 - Pepper, @pompanua1, u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50 (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50, Submitted — Scored round 1, $0 (hasil final 2027-01-01), 2026-12-09
 - Pepper, @pompanua1, u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6 (mini, gratis), https://make.fun/c/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6, Submitted — Checked round 1, $0 (hasil final 2027-01-04), 2026-12-09
+- Pepper, @pompanua1, u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e67b209e (mini, gratis), https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e67b209e, "First Light — Pump.fun 6H Launch Sniper", Checked — ronde 1, $0 (hasil final 2026-12-24), 2026-12-09
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
