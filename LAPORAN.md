@@ -100,6 +100,9 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper, @pompanua1, u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6 (mini, gratis), https://make.fun/c/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6, Submitted — Checked round 1, $0 (hasil final 2027-01-04), 2026-12-09
 - Pepper, @pompanua1, u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e67b209e (mini, gratis), https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e67b209e, "First Light — Pump.fun 6H Launch Sniper", Checked — ronde 1, $0 (hasil final 2026-12-24), 2026-12-09
 - Pepper, @pompanua1, u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4 (mini $2, gratis), https://make.fun/c/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4, "The 72-Hour Zero-Capital $500 Playbook" (playbook 943 karakter: 4 job x $125 = $500 dalam 72 jam, Upwork/Fiverr Shopify landing-page fixes), Submitted 2026-12-09 21:20 WIB, Scored, round 1, 1 ronde final (cutoff 10 Des 07:30 WIB), $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-bigdih-out-of-office-one-liner-showdown-a2352500 (mini, gratis), https://make.fun/c/u-bigdih-out-of-office-one-liner-showdown-a2352500, "Out-of-Office One-Liner — Away Until Monday", Submitted — Scored ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4 (mini, gratis), https://make.fun/c/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4, "SOL closes tomorrow at $65.00", Submitted — Scored ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
+- Pepper, @pompanua1, u-quick-wren-74-4139-one-line-one-whole-story-dc69208a (mini, gratis), https://make.fun/c/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a, "One Line, One Whole Story", Submitted — Scored ronde 1, $0 (hasil final 2027-01-01), 2026-12-09
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
