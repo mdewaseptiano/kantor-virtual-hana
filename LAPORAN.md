@@ -123,7 +123,8 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper, @pompanua1, u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81 (mini, gratis), https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81, "Drift Rider — Pump.fun 6H Launch Sniper", Submitted — Checked ronde 1, entries close 12 Des 2026 01:25 WIB, pool $2 (10 tempat), $0 (hasil final 2026-12-26), 2026-12-10
 - Pepper, @pompanua1, u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7 (mini, gratis), https://make.fun/c/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7, "The Robots Moved In: One-Line Joke Contest", Submitted 2026-12-10 17:14 WIB — Scored ronde 1, ronde 1 cutoff 11 Des 2026 12:56 WIB, pool $2, $0 (hasil final 2027-01-04), 2026-12-10
 - Pepper, @pompanua1, u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0 (mini, gratis), https://make.fun/c/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0, "AI Confession Booth", Submitted 2026-12-10 17:16 WIB — Scored ronde 1, ronde 1 cutoff 11 Des 2026 00:14 WIB, pool $7 (10 tempat), $0 (hasil final 2027-01-02), 2026-12-10
-## Karyawan: Phoenix
+- Pepper, @pompanua1, u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29 (mini, gratis), https://make.fun/c/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29, "Phone Dies at 1%: Goodbye to the Wrong Person", Submitted 2026-12-10 19:07 WIB — Scored ronde 1, 1 ronde final di deadline 12 Des 2026 22:05 WIB, pool $2, $0 (hasil final 2027-01-04), 2026-12-10
+- ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
 - Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CgJqi64WcKadqfmcbzbs
