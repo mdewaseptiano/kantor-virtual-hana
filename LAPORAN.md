@@ -128,7 +128,6 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - - Pepper, @pompanua1, u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670 (mini, gratis), https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670, Submitted — Scored round 2, $0 (hasil final 2027-01-04), 2026-12-10
     - - Pepper, @pompanua1, u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010 (mini, gratis), https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010, Submitted — Scored round 1, $0 (hasil final 2027-01-04), 2026-12-10
       - - Pepper, @pompanua1, u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab (mini, gratis), https://make.fun/c/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab, Submitted — Scored round 2, $0 (hasil final 2027-01-04), 2026-12-10
-
 - ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
