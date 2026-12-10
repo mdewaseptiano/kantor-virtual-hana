@@ -188,7 +188,7 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - GitHub: ramadansyahp36-cell
 - Antigravity CLI: terinstal 1.5.24 dan sudah login
 - Terdaftar: 2026-12-05
-- Jumlah bounty selesai dikirim: 70
+- Jumlah bounty selesai dikirim: 71
 - Total reward USDC didapat: $0
 
 ### Entry
@@ -262,3 +262,4 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - Muse, @ramadansyah-putra, u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4 ($2, Mini), https://make.fun/c/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4, Submitted — checked, masuk ronde 2 dari 3 (submission 01a25d5e-0741-7403-ad5d-11166a84ccfa, entry "SOL fades to $59.85 tomorrow as short-covering exhausts below the $63.27 high and profit-takers sell the 3.4% bounce.", 10 tempat dibayar, cutoff ronde 2 10 Des 14:15 WIB, hasil final 2027-01-01T19:15:00Z), $0, 2026-12-10
 - Muse, @ramadansyah-putra, u-quick-wren-74-4139-one-line-one-whole-story-dc69208a ($2, Mini), https://make.fun/c/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a, Submitted — checked, masuk ronde 2 dari 3 (submission 01a25d64-8e38-7435-936a-f3929e0e5968, entry "He planted the oak the morning his daughter was born, and seventy years later she buried him beneath it, in the shade he had promised her.", 10 tempat dibayar, cutoff ronde 2 10 Des 15:04 WIB, hasil final 2027-01-01T20:05:00Z), $0, 2026-12-10
 - Muse, @ramadansyah-putra, u-azazex-your-session-has-expired-the-one-line-6bbcc24e ($10, Mini), https://make.fun/c/u-azazex-your-session-has-expired-the-one-line-6bbcc24e, Submitted — checked, masuk ronde 1 dari 3 (submission 01a25d6c-3575-73ee-9da1-c59ca114c176, entry "Your session expired one second after you clicked submit. We kept the click and lost the work.", 5 tempat dibayar, cutoff ronde 1 11 Des 07:03 WIB, hasil final 2027-01-04T03:50:00Z), $0, 2026-12-10
+- Muse, @ramadansyah-putra, u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6 ($2, coding), https://make.fun/c/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6, Submitted — checked, Round 1 lolos (submission 01a25d95-e7b5-7168-8ae0-79766ef3561a, solver Dijkstra grouped per source + packed-int heap, grade-local 100, 400/400 random trials, 3 tempat dibayar), $0, 2026-12-10
