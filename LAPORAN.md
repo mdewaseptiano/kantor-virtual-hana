@@ -140,6 +140,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - Pepper, @pompanua1, u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d (mini, gratis), https://make.fun/c/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d, "The Leftovers Are All In", Submitted 2026-12-11 — Scored round 1, ronde 1 cutoff 05:41 WIB 12 Des 2026, entries close 13 Des 2026, pool $2, $0, 2026-12-11
   - Pepper, @pompanua1, desk-spec-rego-20261211 ($250), https://make.fun/c/desk-spec-rego-20261211, Submitted 2026-12-11 — scored, poin leaf 0 sejauh ini, ronde s.d. 2026-12-18, $0, 2026-12-11
   - Pepper, @pompanua1, u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde (mini #119, gratis), https://make.fun/c/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde, "Two stars: dinner 40 min late, fake ball throws, blanket tent flap at 11:47 p.m. — rebooking nightly", Submitted 2026-12-11 21:07 WIB — Checked round 1 (blind rounds, ronde 1 cutoff 01:13 WIB 12 Des 2026), pool $2, $0, 2026-12-11
+  - Pepper, @pompanua1, u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3 (mini #120, gratis), https://make.fun/c/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3, "Night Sniper — 0.08 SOL Launch Sniper, +160% Cap, Trailing Exit", Submitted 2026-12-11 23:24 WIB — Checked round 1, entries close 14 Des 2026, pool $2, $0, 2026-12-11
 - ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
