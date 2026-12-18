@@ -272,7 +272,6 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
 - Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CgJqi64WcKadqfmcbzbs
-- 
 - Terdaftar: 2026-12-05
 - Status pendaftaran: detail dikirim untuk didaftarkan Hana
 - Jumlah bounty selesai dikirim: 17
