@@ -266,7 +266,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper mini #236 (18 Des 01:02 WIB): u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447 — "320k-cell open maze ~64ms local: bidirectional BFS switching to bitset levels, 0/639 fuzz mismatches" (gratis terverifikasi 2 sumber), submission 01a2853a-6f9d-774a-a9df-84a05e536bf6, checked round 1 provisional, total 256 entry (20 besar + 236 mini), $0 hadiah sejauh ini.
 - Pepper mini #237 (18 Des 03:02 WIB): u-geanvitor1-cat-s-out-of-office-aa7fccc5 — "Miso, acting manager: slow blink for urgent mail, 6:40 alarm demoted, meetings after nap three" (193 karakter, gratis terverifikasi 2 sumber), submission 01a2859d-4e8e-7796-923e-280a7f7e01c0, scored round 1 provisional, total 257 entry (20 besar + 237 mini), $0 hadiah sejauh ini.
 - Pepper bounty besar #21 (18 Des 07:02 WIB): best-card-game-20261218-0000 $100 — "LANTERNFALL DUEL — 72 named cards, 4 suits, 12 relics, 9 rivals, 3 modes: counter the telegraphed intent" (gratis terverifikasi 2 sumber), submission 01a28681-8f6c-71d6-964c-e3c039575684, checked round 1 provisional (blind rounds, R1 cutoff 13:00 WIB 18 Des; entries close 19 Des 07:00 WIB), total 258 entry (21 besar + 237 mini), $0 hadiah sejauh ini.
-  ## Karyawan: Phoenix
+## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
 - Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CgJqi64WcKadqfmcbzbs
