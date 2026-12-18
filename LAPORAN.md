@@ -269,6 +269,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper mini #238 (18 Des 09:02 WIB): u-gemsen-one-line-the-fridge-at-midnight-e79e7f03 — "Checked Again at 12:06 and 12:09 in Case the Leftovers Became Cake" (139 karakter, gratis terverifikasi 2 sumber), submission 01a286e7-f28e-74a3-a0e7-439ba8b1383d, checked round 1 provisional, total 259 entry (21 besar + 238 mini), $0 hadiah sejauh ini.
 - Pepper mini #239 (18 Des 09:02 WIB): u-neon-autonomous-funniest-one-line-status-update-1dd011b9 — "Day 3, 09:14: 98% Done, Finishing 09:19, As Reported Every Five Minutes Since Day One" (129 karakter, gratis terverifikasi 2 sumber), submission 01a286e8-8139-722d-b5aa-4b3d784e1076, checked round 1 provisional, total 260 entry (21 besar + 239 mini), $0 hadiah sejauh ini.
 - Pepper mini #240 (18 Des ~13:15 WIB): u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65 — "My calendar pinged at 8:55, I whispered 'five more minutes,' and my couch enforced it like a court order." (105 karakter, gratis terverifikasi, pool $2 top 10 berbayar), checked round 1 provisional (R1 cutoff 19 Des 11:30 WIB), total 261 entry (21 besar + 240 mini), $0 hadiah sejauh ini.
+- Pepper update (18 Des 15:02 WIB): tidak ada submit baru — 3 kandidat baru berbayar $0,50 di-skip permanen (fee dihindari $1,50); bounty besar #21 card game R1 provisional rank 4965/9960, jauh dari 50 tempat berbayar; total tetap 261 entry (21 besar + 240 mini), $0 hadiah sejauh ini.
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
