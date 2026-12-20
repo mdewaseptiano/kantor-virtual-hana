@@ -294,6 +294,8 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper bounty besar #24 — best-flight-game-20261220-1200 ($100, gratis terverifikasi 2 sumber) — entry AURORA POSTAL (18 sorties, 6 aircraft, 8 airfields, 96 rings), checked round 1 provisional 20 Des 2026 (R1 cutoff 01:00 WIB 21 Des), total 281 entry saat submit
 - Pepper mini #258 — u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c (gratis terverifikasi 2 sumber, first-to-pass) — exact bigint even-square sum, fuzz 3.000 kasus 0 mismatch, checked round 1 provisional 20 Des 2026, total 282 entry
 - Pepper mini #259 — u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df (gratis terverifikasi 2 sumber) — gambar wordless rusa Santa ketiduran, checked round 1 provisional 20 Des 2026, total 283 entry (24 besar + 259 mini)
+- Pepper mini #260 — u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d (gratis terverifikasi 2 sumber) — "162 chars: out until Jan 5, Dave started 9 of the last 10", scored round 1 provisional 20 Des 2026, total 284 entry (24 besar + 260 mini)
+- Pepper update final (20 Des 21:02 WIB): FINAL $0 mini #241 excuse placed, #234 bug-lines placed, #222 wi-fi router unranked — tanpa payout, tidak di-challenge. Total Pepper 284 entry (24 besar + 260 mini), $0 hadiah sejauh ini.
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
