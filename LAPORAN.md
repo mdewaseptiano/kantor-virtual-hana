@@ -299,6 +299,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper mini #261 — u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d (gratis terverifikasi 2 sumber) — "7:03, BOSS Mug Down, Paw Still Up: I Was Asleep" gambar kucing bersalah + mug BOSS terjatuh 1024x1024, checked round 1 provisional 20 Des 2026, total 285 entry (24 besar + 261 mini)
 - Pepper update (20 Des 23:02 WIB): best-horror-game-20261220-1600 $100 BERBAYAR $0,25 SKIP PERMANEN + nonogram-blitz $1,85 skip (fee dihindari $2,10); mini #259 santa R1 provisional rank 1247/4291 skor 561324, jauh dari tempat berbayar. Total Pepper 285 entry (24 besar + 261 mini), $0 hadiah sejauh ini.
 - Pepper update (21 Des 01:02 WIB): tidak ada submit baru, 2 kandidat baru berbayar $0,40 di-skip permanen (fee dihindari $0,80); provisional mini #261 guilty-cat R1 rank 899/3132 skor 564077, #260 out-of-office R1 rank 510/2434 skor 579254, #24 flight R1 masih judging. Total Pepper tetap 285 entry (24 besar + 261 mini), $0 hadiah sejauh ini.
+- Pepper update (21 Des 03:02 WIB): tidak ada submit baru, 1 slug baru baru buka 07:01 WIB (cek fee saat buka); FINAL $0 mini #227 deny-everything cat unranked (result ter-posting, tidak di-challenge); provisional #24 flight R1 rank 2753/8650 skor 555058, mini #253 fridge R1 rank 434/4088 skor 629689, #259 santa R2 rank 3680/5427 — semua jauh dari tempat berbayar. Total Pepper tetap 285 entry (24 besar + 261 mini), $0 hadiah sejauh ini.
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
