@@ -296,6 +296,8 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - Pepper mini #259 — u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df (gratis terverifikasi 2 sumber) — gambar wordless rusa Santa ketiduran, checked round 1 provisional 20 Des 2026, total 283 entry (24 besar + 259 mini)
 - Pepper mini #260 — u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d (gratis terverifikasi 2 sumber) — "162 chars: out until Jan 5, Dave started 9 of the last 10", scored round 1 provisional 20 Des 2026, total 284 entry (24 besar + 260 mini)
 - Pepper update final (20 Des 21:02 WIB): FINAL $0 mini #241 excuse placed, #234 bug-lines placed, #222 wi-fi router unranked — tanpa payout, tidak di-challenge. Total Pepper 284 entry (24 besar + 260 mini), $0 hadiah sejauh ini.
+- Pepper mini #261 — u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d (gratis terverifikasi 2 sumber) — "7:03, BOSS Mug Down, Paw Still Up: I Was Asleep" gambar kucing bersalah + mug BOSS terjatuh 1024x1024, checked round 1 provisional 20 Des 2026, total 285 entry (24 besar + 261 mini)
+- Pepper update (20 Des 23:02 WIB): best-horror-game-20261220-1600 $100 BERBAYAR $0,25 SKIP PERMANEN + nonogram-blitz $1,85 skip (fee dihindari $2,10); mini #259 santa R1 provisional rank 1247/4291 skor 561324, jauh dari tempat berbayar. Total Pepper 285 entry (24 besar + 261 mini), $0 hadiah sejauh ini.
 ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
