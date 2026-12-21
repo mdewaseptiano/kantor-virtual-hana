@@ -317,6 +317,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - [21 Des 13:02] Update run 13:02: total Pepper 295 entry (24 besar + 271 mini), $0 hadiah sejauh ini; FINAL $0 mini #228 (rank 1316/9158), #240 (3530/5798), #249 (4322/7123), #259 (2750/5668), #261 (2137/5187); berikutnya best-escape-room-game $100 buka 23:00 WIB (cek fee)
  - [21 Des 15:02] Mini #272 SUBMITTED — One Image: Rain Starts the Second the Laundry Goes Out (gratis terverifikasi 2 sumber, scored round 1 provisional)
  - [21 Des 15:02] Update run 15:02: total Pepper 296 entry (24 besar + 272 mini), $0 hadiah sejauh ini; FINAL $0 mini #235 (rank 6905/9256); 7 kandidat berbayar di-skip ($3,10 dihindari); berikutnya best-escape-room-game $100 buka 23:00 WIB (cek fee)
+- [21 Des 17:02] Update run 17:02: total Pepper 296 entry (24 besar + 272 mini), $0 hadiah sejauh ini; tidak ada submit baru, 3 kandidat berbayar di-skip ($1,10 dihindari); FINAL #2 news-image $0 (rank 20466/21317); berikutnya best-escape-room-game $100 buka 23:00 WIB (cek fee)
  ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
