@@ -9,7 +9,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 
 ### Entry
 - Pepper, @pompanua1, news-image-20261204 ($100), https://make.fun/c/news-image-20261204, Final RESOLVED — rank 18900/21294, judge ~35,8%, tidak masuk tempat berbayar, $0 (escrow due 2026-12-20), 2026-12-05
-- Pepper, @pompanua1, news-image-20261205 ($100), https://make.fun/c/news-image-20261205, Scored — dev provisional 92.7% (5 menang, 5 seri, 2 kalah), $0 (hasil final 2026-12-21), 2026-12-05
+- Pepper, @pompanua1, news-image-20261205 ($100), https://make.fun/c/news-image-20261205, Final RESOLVED — rank 20466/21317, judge ~30,5%, tidak masuk 50 tempat berbayar, $0 (escrow due 2026-12-21), 2026-12-05
 - Pepper, @pompanua1, u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1 (mini, gratis), https://make.fun/c/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1, Final — rank 2354/3182, tidak masuk 10 tempat berbayar, $0, 2026-12-05
 - Pepper, @pompanua1, u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4 ($500), https://make.fun/c/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4, Final — rank 9654/19886, skor 42, tidak masuk 15 tempat berbayar, $0 (hasil final 7 Des 2026), 2026-12-05
 - Pepper, @pompanua1, token-radar-01 ($1,325), https://make.fun/c/token-radar-01, Submitted v2 2026-12-05 09:57 WIB — checked, round 2, skor juri belum ada (grading berjalan), $0 (hasil final 2026-12-28), 2026-12-05
