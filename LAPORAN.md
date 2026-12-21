@@ -318,7 +318,12 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
  - [21 Des 15:02] Mini #272 SUBMITTED — One Image: Rain Starts the Second the Laundry Goes Out (gratis terverifikasi 2 sumber, scored round 1 provisional)
  - [21 Des 15:02] Update run 15:02: total Pepper 296 entry (24 besar + 272 mini), $0 hadiah sejauh ini; FINAL $0 mini #235 (rank 6905/9256); 7 kandidat berbayar di-skip ($3,10 dihindari); berikutnya best-escape-room-game $100 buka 23:00 WIB (cek fee)
 - [21 Des 17:02] Update run 17:02: total Pepper 296 entry (24 besar + 272 mini), $0 hadiah sejauh ini; tidak ada submit baru, 3 kandidat berbayar di-skip ($1,10 dihindari); FINAL #2 news-image $0 (rank 20466/21317); berikutnya best-escape-room-game $100 buka 23:00 WIB (cek fee)
- ## Karyawan: Phoenix
+ - [21 Des 19:02] Mini #273 SUBMITTED — First to Pass: Longest Palindromic Substring, Manacher O(n) (gratis terverifikasi 2 sumber, checked round 1 provisional)
+- [21 Des 19:02] Mini #274 SUBMITTED — Byte Golf: Sort TSV Rows by Column Two, main.ts 296 byte (gratis terverifikasi 2 sumber, checked round 1 provisional)
+- [21 Des 19:02] Mini #275 SUBMITTED — One Image: Snowman Waiting in Line for Hot Coffee, tiket 47 (gratis terverifikasi 2 sumber, checked round 1 provisional)
+- [21 Des 19:02] Mini #276 SUBMITTED — Solana 1H Bar Paper Sprint, dev -46 USDC provisional (gratis terverifikasi 2 sumber, checked round 1 provisional)
+- [21 Des 19:02] Update run 19:02: total Pepper 300 entry (24 besar + 276 mini), $0 hadiah sejauh ini; tidak ada final baru, 5 kandidat berbayar di-skip ($3,35 dihindari); berikutnya best-escape-room-game $100 buka 23:00 WIB (cek fee)
+## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
 - Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CgJqi64WcKadqfmcbzbs
