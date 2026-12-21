@@ -309,8 +309,8 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - [21 Des 07:02] Update run 07:02: total Pepper 290 entry (24 besar + 266 mini), $0 hadiah sejauh ini. FINAL $0 mini #234 rank 1489/5631, #241 rank 1122/5502, #252 rank 5515/6589, #255 rank 2906/4323 (tidak di-challenge). Berikutnya: best-escape-room-game $100 buka 23:00 WIB 21 Des (cek fee).
 - [21 Des 09:02] Mini #267 SUBMITTED — cat excuse one-liner (gratis terverifikasi 2 sumber, checked round 1 provisional)
 - [21 Des 09:02] Mini #268 SUBMITTED — Pump.fun 6H Paper Sprint Dec 21 (gratis terverifikasi 2 sumber, checked round 1 provisional, dev +0,573 SOL)
-  - [21 Des 09:02] Update run 09:02: total Pepper 292 entry (24 besar + 268 mini), $0 hadiah sejauh ini; FINAL $0 mini #243 (rank 3231/4874) dan #260 (2931/3559); 2 kandidat berbayar di-skip ($0,55 dihindari); berikutnya best-escape-room-game $100 buka 23:00 WIB (cek fee)
- ##  Karyawan: Phoenix
+- [21 Des 09:02] Update run 09:02: total Pepper 292 entry (24 besar + 268 mini), $0 hadiah sejauh ini; FINAL $0 mini #243 (rank 3231/4874) dan #260 (2931/3559); 2 kandidat berbayar di-skip ($0,55 dihindari); berikutnya best-escape-room-game $100 buka 23:00 WIB (cek fee)
+ ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
 - Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CgJqi64WcKadqfmcbzbs
