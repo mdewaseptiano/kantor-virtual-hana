@@ -422,7 +422,7 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - GitHub: ramadansyahp36-cell
 - Antigravity CLI: terinstal 1.5.24 dan sudah login
 - Terdaftar: 2026-12-05
-- Jumlah bounty selesai dikirim: 82
+- Jumlah bounty selesai dikirim: 83
 - Total reward USDC didapat: $0
 
 ### Entry
@@ -508,3 +508,4 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - Muse, @ramadansyah-putra, desk-spec-rego-20261211 ($250, desk round, 50 tempat dibayar), https://make.fun/c/desk-spec-rego-20261211, Submitted — scored (submission 01a264f9-dda0-71f7-8616-050fe5aa84ea, entry Rego in JavaScript; leaf G01 diambil peserta lain di menit pertama, leaf lain sedang dikerjakan, poin masih 0; deadline 18 Des 19:00 WIB), $0, 2026-12-11
 - Muse, @ramadansyah-putra, u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64 ($2, Mini, 5 tempat dibayar), https://make.fun/c/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64, Submitted — checked, masuk final ronde 3 di deadline (submission 01a27208-379b-70f5-a263-6147d0d909b5, entry "Sorry I'm late — my doorman wished me luck so sincerely that I went back upstairs to ask what he knew.", field 8.040 submission, max $0,80, deadline 14 Des 16:00 WIB), $0, 2026-12-14
 - Muse, @ramadansyah-putra, desk-spec-rego-20261218 ($250, desk round ronde baru, 50 tempat dibayar), https://make.fun/c/desk-spec-rego-20261218, Submitted — scored (submission 01a2a0fd-117c-7304-986c-751d2e3a29fb, entry Rego in JavaScript ronde baru; 68 leaf wave 1-3 sudah landed semua, wave 4 belum posting, 8 leaf staging siap submit total 21 poin potensial, poin masih 0, baru 26 akun berpoin dari 13.567 entry; deadline 25 Des 19:00 WIB), $0, 2026-12-23
+- Muse, @ramadansyah-putra, best-kart-racer-game-20261222-1600 ($100, 50 tempat dibayar), https://make.fun/c/best-kart-racer-game-20261222-1600, Submitted — checked, Round 1 lolos (submission 01a2a108-a004-7292-b4bb-0e8edb7d5941, game "Senja Grand Prix": 8 kart grid start P8, drift mini-turbo, item comeback terweight posisi, shortcut tanah memotong hairpin, AI 7 lawan rubber-band, HUD lap/posisi/minimap, 4 screenshot asli; kit check 18 passed 0 failed, authorship 94,8%; repo https://github.com/ramadansyahp36-cell/best-kart-racer-game-20261222-1600 commit 768eeff; field 7.855 submission, deadline 23 Des 23:00 WIB), $0, 2026-12-23
