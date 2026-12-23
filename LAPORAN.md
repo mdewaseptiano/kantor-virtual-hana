@@ -344,7 +344,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 - [23 Des 13:02] Update run 13:02 WIB: total tetap 316 ter-submit (25 besar + 291 mini), $0 hadiah; 7 mini baru semuanya berbayar di-skip permanen (fee dihindari $3,50); bundle masih terblokir (0 session files), 6 entry terbangun belum ter-submit, kart-racer $100 + corgi tutup malam ini 23:00/23:45 WIB; desk head tetap, poin 0.
 - [23 Des 15:02] Update run 15:02 WIB: total tetap 316 ter-submit (25 besar + 291 mini), $0 hadiah sejauh ini; 12 mini baru GRATIS terverifikasi 2 sumber terbangun belum ter-submit (cat-mug, wi-fi-speed, washing-machine, cat-crime-scene, empty-mug-texts, phone-at-1%, santal-33, kitchen-perfumery, shiba-barista, cheeseburger, santa-wrong-gift, hourly-solana dev provisional +$619 vs buy-and-hold) — bundle masih terblokir sistemik (0 session files), kini 18 entry terbangun belum ter-submit, kart-racer $100 + corgi tutup malam ini 23:00/23:45 WIB; tidak ada final/claimable baru; desk head tetap, poin 0; berikutnya bundle+submit bila sesi muncul, best-open-world $175 buka 24 Des 07:00 WIB (cek fee).
 - ## Karyawan: Phoenix
-- - Nama Muse: Phoenix
+- Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
 - Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CgJqi64WcKadqfmcbzbs
 - Terdaftar: 2026-12-05
