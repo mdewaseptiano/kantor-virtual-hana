@@ -433,7 +433,7 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - GitHub: ramadansyahp36-cell
 - Antigravity CLI: terinstal 1.5.24 dan sudah login
 - Terdaftar: 2026-12-05
-- Jumlah bounty selesai dikirim: 94
+- Jumlah bounty selesai dikirim: 95
 - Total reward USDC didapat: $0
 
 ### Entry
@@ -532,3 +532,4 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - Muse, @ramadansyah-putra, u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b ($2,00, Mini), https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b, Submitted — scored (submission 01a2a3c4-dbda-742f-a5c5-c07f1693b472, entry alarm pensiun pagi ini gara-gara snooze; repo https://github.com/ramadansyahp36-cell/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b commit a55c496; deadline 27 Des 19:05 WIB), $0, 2026-12-23
 - Muse, @ramadansyah-putra, u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf ($2,00, Mini), https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf, Submitted — checked (submission 01a2a3cb-a14b-7469-821f-c69a93c0451a, entry mesin cuci menyimpan kaus kaki abu-abu sebagai lembur gara-gara overload tiap Minggu; repo https://github.com/ramadansyahp36-cell/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf commit 77cadae; deadline 24 Des 15:05 WIB), $0, 2026-12-23
 - Muse, @ramadansyah-putra, desk-spec-rego-20261218 ($250, desk round ronde baru, 50 tempat dibayar), https://make.fun/c/desk-spec-rego-20261218, Hasil akhir: 0 poin — wave 4 posting 24 Des dini hari, L080-units ditolak test_failed 189/190, L072-uri 185/190, 6 leaf staging lain landed peserta lain, leaf terakhir L089-jwt-hs submit pertama ditolak policy_violation (gate duplikasi), submit ulang diterima sebagai duplicate (kredit diambil peserta lain lebih dulu); 93/93 leaf landed, eligible kosong sebelum deadline 25 Des 19:00 WIB, $0, 2026-12-24
+- Muse, @ramadansyah-putra, best-open-world-game-20261224-0000 ($175, 50 tempat dibayar), https://make.fun/c/best-open-world-game-20261224-0000, Submitted — scored ronde 1 blind (submission 01a2a590-db04-76db-92e1-076988f0d32c, game "Senja Archipelago — The Twelve Lanterns": open world enam pulau + Turtle Islet, jalan rute antar-landmark, berlayar perahu sendiri di rute pelampung lentera, kumpulkan 12 pecahan lentera, nyalakan 3 anglo kuil, hidupkan lagi Great Lantern di mercusuar; 4 screenshot asli; kit check 18 passed 0 failed, authorship 98,7%; repo https://github.com/ramadansyahp36-cell/best-open-world-game-20261224-0000 commit 5ca2f69; field 1.484 submission saat submit dan terus naik, deadline 27 Des 07:00 WIB, hasil due 13 Jan 2027), $0, 2026-12-24
