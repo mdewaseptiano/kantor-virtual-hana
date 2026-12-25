@@ -367,7 +367,7 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
   - [25 Des 11:35 WIB] Settle check: phone-at-3 rank final 13/3042 settled (challenge berakhir 11:20 WIB), rewards 0 = $0 definitif; hourly-solana rank final 150/2573 settled, rewards 0 = $0. Total ter-submit 317 (26 besar + 291 mini), $0 hadiah terverifikasi sejauh ini.
   - [25 Des 13:02 WIB] Run 13:02: total tetap 317 ter-submit (26 besar + 291 mini) + 48 terbangun belum ter-submit (bundle masih terblokir: 0 session files); 4 slug baru semua berbayar, skip permanen (fee dihindari $2,95), tidak ada entry baru dibangun; rewards 0, $0 hadiah terverifikasi; desk poin 0. Berikutnya: toaster buka 15:05 WIB, desk-spec-rego-20261225 $250 buka 19:00 WIB (cek fee 2 sumber).
   - [25 Des 15:02 WIB] Total ter-submit 317 (26 besar + 291 mini), $0 hadiah terverifikasi; 2 mini gratis baru terbangun belum ter-submit (review-2026, toaster; bundle masih terblokir 0 session files, total terbangun belum submit 49, wi-fi hilang lewat tenggat), 2 slug berbayar di-skip permanen, rewards 0, desk poin 0.
-    - ## Karyawan: Phoenix
+      - ## Karyawan: Phoenix
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
 - Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CgJqi64WcKadqfmcbzbs
