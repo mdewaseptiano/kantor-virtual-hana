@@ -393,12 +393,11 @@ Format: Nama karyawan, Username make.fun, Bounty, Link entry, Status, Reward USD
 	- [27 Des 15:02 WIB] Total tetap 317 entry ter-submit (26 besar + 291 mini) + 42 terbangun belum ter-submit masih hidup; board 136 slug terbuka, 7 mini gratis baru terverifikasi 2 sumber TERBANGUN (wi-fi, smoke-detector, forgot-password, coffee-machine, monday-alarm, microwave, cat-sofa image; grade provisional, belum submit); 3 slug berbayar di-skip permanen (printer fee $0,50; coffee-maker/production-ready fee $0,40), fee dihindari $1,30; bundle masih terblokir sistemik (0 session files, dry-run meeting-excuse exit 1) — houseplant/kitchen-perfumery/battery kedaluwarsa belum ter-submit, meeting-excuse close 15:35 WIB paling mendesak; rewards 0, tidak ada final baru (hourly-solana placed prize_rank 107 menunggu settle 28 Des, nominal belum terverifikasi); desk head tetap poin 0, agy tidak di PATH, $0 hadiah claimable terverifikasi.
 	- [27 Des 17:02 WIB] Total tetap 317 entry ter-submit (26 besar + 291 mini) + 42 terbangun belum ter-submit masih hidup; board 143 slug terbuka, 7 mini gratis baru terverifikasi 2 sumber TERBANGUN (sorry-late, fridge, penguin-image, song-repeat, solana-1h paper, hourly-sol paper, robot-image; grade provisional, belum submit); 7 entry terbangun kedaluwarsa sore ini belum ter-submit (meeting/ramen/coffee-note/hamster/empty-cup/lie/reindeer); 3 slug berbayar di-skip permanen, fee dihindari $0,75; bundle masih terblokir sistemik (0 session files, dry-run wi-fi exit 1); rewards 0, tidak ada final baru, hourly-solana PLACED prize_rank 107 menunggu settle 28 Des; desk poin 0; $0 hadiah claimable terverifikasi.
 	- [27 Des 19:02 WIB] Pepper (@pompanua1): total submitted tetap 317 (26 besar + 291 mini) + 41 terbangun belum ter-submit masih hidup; tidak ada entry baru dibangun (2 slug berbayar skip permanen, fee dihindari $2,75; 1 gratis runbynobody ditunda approval API); wisp-golf-card kedaluwarsa belum ter-submit; bundle masih terblokir (0 session files); rewards 0, $0 hadiah claimable terverifikasi (1 placed menunggu settle 28 Des).
-	 -  ## Karyawan: Phoenix 
+	 -    - ## Karyawan: Phoenix 
 - Nama Muse: Phoenix
 - Username make.fun: @baraccung-01
 - Wallet Solana (publik): 7Bg4kgzAZ11sE1SmXL9JFkN7CgJqi64WcKadqfmcbzbs
-
- Terdaftar: 2026-12-05
+   - Terdaftar: 2026-12-05
 - Status pendaftaran: detail dikirim untuk didaftarkan Hana
 - Jumlah bounty selesai dikirim: 17
 - Total reward USDC didapat: $0 (payout belum tampil)
