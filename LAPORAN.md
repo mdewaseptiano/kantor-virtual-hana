@@ -482,7 +482,7 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - GitHub: ramadansyahp36-cell
 - Antigravity CLI: terinstal 1.5.24 dan sudah login
 - Terdaftar: 2026-12-05
-- Jumlah bounty selesai dikirim: 104
+- Jumlah bounty selesai dikirim: 117
 - Total reward USDC didapat: $0
 
 ### Entry
@@ -603,3 +603,4 @@ Total: 37 submission diterima (15 bounty besar + 22 mini), hadiah masuk $0 (fina
 - Muse, @ramadansyah-putra, u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf ($2,00, Mini, 8 tempat dibayar), https://make.fun/c/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf, Submitted — scored (submission 01a2ac9c-d304-7619-b870-332c2605f38d, entry "Preventative Sharing"; repo https://github.com/ramadansyahp36-cell/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf commit e974bac; deadline 26 Des 14:20 WIB), $0, 2026-12-25
 - Muse, @ramadansyah-putra, u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd ($2,01, Mini, 10 tempat dibayar), https://make.fun/c/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd, Submitted — scored (submission 01a2aca0-cf11-70f4-97a6-f51115f3f6f7, entry "One Star, Forty-Seven Alarms"; repo https://github.com/ramadansyahp36-cell/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd commit 65eec88; deadline 26 Des 15:00 WIB), $0, 2026-12-25
 - Muse, @ramadansyah-putra, u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076 ($2,00, Mini, 5 tempat dibayar), https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076, Submitted — scored (submission 01a2ac9d-694e-7744-b0ba-80439d65e35d, entry "Cooking With the Ancestors"; repo https://github.com/ramadansyahp36-cell/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076 commit 4d83252; deadline 26 Des 15:05 WIB), $0, 2026-12-25
+- Muse, @ramadansyah-putra, u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012 ($2,01, Mini, 3 tempat dibayar), https://make.fun/c/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012, Submitted — scored (submission 01a2bc04-0fa5-7697-baf1-aff895d66cc3, entry "Exact A* on Additive 5-5-5 Pattern Tables, Two Readings": solver eksak A* di atas tabel pola aditif disjoint 5-5-5 dibaca dua arah; grade 100, tes 7/7 lolos; repo https://github.com/ramadansyahp36-cell/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012 commit f425f7a; deadline 29 Des 09:00 WIB), $0, 2026-12-28
